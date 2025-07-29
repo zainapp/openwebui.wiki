@@ -39,8 +39,9 @@ docker run -d -p 3000:8080 --name open-webui ghcr.io/open-webui/open-webui:lates
 Docker konteynerini kontrol etmek için: docker ps
 
 open-webui konteyneri "Up" ve "healthy" durumda olmalıdır.
-Yüklü modelleri görmek için:ollama list
+Yüklü modelleri görmek için:ollama list  komutu kullanılmalıdır
 
-<img width="1914" height="1023" alt="Ekran görüntüsü 2025-07-29 121226" src="https://github.com/user-attachments/assets/66210a3d-90c9-4033-804b-4444b8b0e37e" />
 
-<img width="1914" height="1023" alt="Ekran görüntüsü 2025-07-29 121314" src="https://github.com/user-attachments/assets/a0813e7b-2174-4912-9d37-0f4155da4cf0" />
+<img width="1691" height="855" alt="Ekran görüntüsü 2025-07-29 121226" src="https://github.com/user-attachments/assets/6e7a6c9f-9e9a-44ae-903f-a4916530915c" />
+
+<img width="1683" height="773" alt="Ekran görüntüsü 2025-07-29 121314" src="https://github.com/user-attachments/assets/6359a3d0-1a98-4085-b53b-1ea1bb6cfc6b" />
